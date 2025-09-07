@@ -1,4 +1,4 @@
-# Sistema de Nota Fiscal Simples
+# Nota Fiscal em Python Simples
 
 ![Python](https://img.shields.io/badge/python-3.x-blue?logo=python)
 
@@ -9,38 +9,32 @@ Data de criação: 24/08/2025
 ---
 
 ## Descrição
-Este é um **sistema simples de nota fiscal** desenvolvido em Python. Ele permite gerar uma mini nota fiscal contendo:
+Sistema simples em Python para gerar **mini notas fiscais** com:
 
-- Itens comprados
-- Quantidade de cada item
-- Preço unitário
-- Subtotal por item
-- Total geral
+- Itens comprados  
+- Quantidade  
+- Preço unitário  
+- Subtotal por item  
+- Total geral  
 
-O sistema também permite salvar a nota fiscal em um **arquivo de texto** (`nota_fiscal.txt`) e enviar para a **impressora padrão** do sistema.
-
-É ideal para **pequenos negócios** que precisam emitir notas rápidas e simples. Com o arquivo de texto gerado, você pode:
-
-- Imprimir diretamente
-- Enviar por e-mail
-- Converter em PDF para maior controle
+Permite salvar a nota em um **arquivo de texto** (`nota_fiscal.txt`) e enviar para a **impressora padrão**. Ideal para **pequenos negócios**.
 
 ---
 
 ## Funcionalidades
 
-- Inserção de itens de forma interativa até o usuário decidir parar
-- Cálculo automático de subtotal e total
-- Impressão na impressora padrão do sistema (Windows, Linux e Mac)
-- Salva a nota fiscal em arquivo de texto
-- Mostra a nota fiscal no console
+- Inserção interativa de itens até o usuário decidir parar  
+- Cálculo automático de subtotal e total  
+- Impressão na impressora padrão do sistema (Windows, Linux e Mac)  
+- Geração de arquivo de texto com a nota fiscal  
+- Exibição da nota fiscal no console  
 
 ---
 
-## Tecnologias utilizadas
+## Tecnologias
 
-- Python 3.x
-- Módulos nativos: `os` e `sys`
+- Python 3.x  
+- Módulos nativos: `os` e `sys`  
 
 ---
 
@@ -49,4 +43,4 @@ O sistema também permite salvar a nota fiscal em um **arquivo de texto** (`nota
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/Uhalace/SeuRepositorio.git
+git clone https://github.com/Uhalace/nota-fiscal-em-python-simples.git
