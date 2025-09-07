@@ -26,6 +26,8 @@ def gerar_nota_fiscal(itens): #função para gerar a nota fiscal
         #formatando a saída para ficar bonitinha
         print(f"{nome:20} x{quantidade:<3} R$ {preco:6.2f}  Subtotal: R$ {subtotal:7.2f}")
     print("=" * 78) #linha de separação
+    total_de_itens = sum(q for _, q, _ in itens) #calculando o total de itens
+    print(f"TOTAL DE ITENS:       {total_de_itens:7.2f}") #formatando a saída do total de itens
     print(f"TOTAL:                R$ {total:7.2f}") #formatando o saída do total
     print("=" * 78) #linha de separação
     #agradecimento final
